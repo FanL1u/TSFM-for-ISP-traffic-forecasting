@@ -1,0 +1,17 @@
+context_length,prediction_length,fewshot_percent,aggregation_level,data_group,method,exogenous
+512,96,0,agg_1_hour,institutions,TTM_zero_shot,off
+1024,96,0,agg_1_hour,institutions,TTM_zero_shot,off
+1536,96,0,agg_1_hour,institutions,TTM_zero_shot,off
+1024,96,0,agg_1_hour,institution_subnets,TTM_zero_shot,off
+1024,96,0,agg_1_hour,ip_addresses_sample,TTM_zero_shot,off
+1024,96,0,agg_1_hour,institutions,TTM_zero_shot,on
+1024,96,0,agg_10_minutes,institutions,TTM_zero_shot,off
+1024,336,0,agg_10_minutes,institutions,TTM_zero_shot,off
+1024,720,0,agg_10_minutes,institutions,TTM_zero_shot,off
+512,336,0,agg_10_minutes,institutions,TTM_zero_shot,off
+1536,336,0,agg_10_minutes,institutions,TTM_zero_shot,off
+1024,192,0,agg_10_minutes,institutions,TTM_zero_shot,on
+1024,192,0,agg_10_minutes,institutions,TTM_zero_shot,off
+1024,96,10,agg_1_hour,institutions,TTM_few_shot,off
+1024,96,30,agg_1_hour,institutions,TTM_few_shot,off
+1024,96,50,agg_1_hour,institutions,TTM_few_shot,off
